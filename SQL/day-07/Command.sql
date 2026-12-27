@@ -1,4 +1,4 @@
--- Day 02: MySQL and TrustBank Exploration
+--  MySQL and TrustBank Exploration
 
 -- 1. Display all databases
 SHOW DATABASES;
