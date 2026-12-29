@@ -1,0 +1,14 @@
+USE trustbank;
+SHOW TABLES;
+SELECT * FROM Branches;
+SELECT customer_id, first_name, city FROM Customers;
+SELECT * FROM Customers WHERE city = 'Coimbatore';
+SELECT * FROM  accounts WHERE status = 'Active';
+SELECT * FROM accounts WHERE account_type = 'Fixed Deposit';
+SELECT * FROM accounts WHERE current_balance > 100000;
+SELECT * FROM accounts ORDER BY current_balance DESC LIMIT 5 ;
+SELECT * FROM Customers WHERE phone IS NULL;
+SELECT customer_id,phone  FROM Customers WHERE phone IS NULL;
+SELECT DISTINCT account_type FROM Accounts;
+SELECT * FROM Transactions WHERE txn_type = 'Debit' AND amount > 5000;
+SELECT txn_id,txn_type,amount FROM  Transactions WHERE amount > 5000 ;
